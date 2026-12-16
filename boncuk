@@ -73,7 +73,7 @@ https://trace-sportstars-samsungnz.amagi.tv/playlist.m3u8t
 https://fbtv.fenerbahce.org/fenerbahcetv.stream/playlist.m3u8
 #EXTINF:-1 group-title="HABER" tvg-id="TV 100.tr" tvg-logo="https://cdn.technettv.com/channel/22926/logo_256_1707397437.png" ,TV 100
 https://ensonhaber-live.ercdn.net/tv100/tv100.m3u8
-#EXTINF:-1 group-title="ULUSAL" tvg-id="TLC.tr" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/500/500/channels/logos/0de9fa25-120c-4b52-b460-e078531f6988.png" ,TLC
+#EXTINF:-1 group-title="ULUSAL" tvg-id="TLC.tr" tvg-logo="https://img-tlctv.mncdn.com/logo.png" ,TLC
 https://kool.ws/kool-iptv/play/951448076791f1a254e7c
 #EXTINF:-1 group-title="ULUSAL" tvg-id="DMAX.tr" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/500/500/channels/logos/6a63a310-1f7d-4d5c-b377-1e497f5b3610.png" ,DMAX
 https://dogus.daioncdn.net/dmax/dmax.m3u8?ce=3&app=5a02c599-d17e-4982-9b04-090934d51af7
