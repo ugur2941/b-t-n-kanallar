@@ -111,6 +111,8 @@ https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
 https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 group-title="ÇOCUK" tvg-id="TRT DİYANET ÇOCUK.tr" tvg-logo="https://www.canlitv.me/poster/trt-diyanet-cocuk.png" ,TRT Diyanet Çocuk
 https://tv-trtdiyanetcocuk.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 group-title="ÇOCUK" tvg-id="Cartoon Network.tr" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0hSiVYLqQKxlg7lnZAX6Gu97pR2ovaW4ZhNsAu48feA&s" ,Cartoon Network
+https://yayin2.canlitv.fun/live/cartoon-network.stream/playlist.m3u8?hash=5b69dd6ff7035b2c1fffcfd4099c76a6
 #EXTINF:-1 group-title="ÇOCUK" tvg-id="MİNİKA GO.tr" tvg-logo="https://cdn.technettv.com/channel/33776/logo_256.png" ,Minika GO
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
 #EXTINF:-1 group-title="ÇOCUK" tvg-id="spacetoongo.tr" tvg-logo="https://img.gercekgundem.com/rcman/Cw820h461q95gc/storage/files/images/2025/06/16/turkiyenin-ilk-galaktik-cocuk-kanali-spacetoon-yayinda-mqvg.jpg" ,spacetoongo
